@@ -108,7 +108,7 @@ export default async function ServicePage({
               priceSpecification: {
                 "@type": "PriceSpecification",
                 priceCurrency: "RUB",
-                minPrice,
+                minPrice: Number(minPrice),
               },
               url: `${site.url}/uslugi/${slug}/`,
             },
@@ -150,6 +150,10 @@ export default async function ServicePage({
             {s.h1}
           </h1>
           <p className="mt-4 text-2xl font-bold text-emerald-400">{s.price}</p>
+          <p className="mt-2 text-xs text-slate-500">
+            Обновлено:{" "}
+            <time dateTime="2026-12-09">9 декабря 2026</time>
+          </p>
 
           <div className="mt-6 max-w-3xl space-y-4 text-slate-300">
             {s.intro.map((p, i) => (

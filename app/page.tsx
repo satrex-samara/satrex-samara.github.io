@@ -55,7 +55,7 @@ const jsonLd = {
         postalCode: contacts.postalCode,
         addressCountry: "RU",
       },
-      geo: { "@type": "GeoCoordinates", latitude: 53.14, longitude: 50.09 },
+      geo: { "@type": "GeoCoordinates", latitude: 53.1229753, longitude: 50.0729263 },
       contactPoint: {
         "@type": "ContactPoint",
         contactType: "customer service",
@@ -73,6 +73,8 @@ const jsonLd = {
       sameAs: [
         "https://vk.com/satrexru",
         "https://dzen.ru/satrex",
+        "https://satrex02.blogspot.com/",
+        "https://www.google.com/maps/place?q=place_id:ChIJJc6eIgGnaEER8CIPUEjPtxg",
         "https://satrex.ru",
       ],
       hasOfferCatalog: {
