@@ -8,7 +8,7 @@ import { pagePhotoSets } from "../lib/page-photos";
 export const metadata: Metadata = {
   title: "Услуги железнодорожной логистики в Самаре — цены и условия",
   description:
-    "Все услуги САТРЭКС на станции Кряж: аренда полувагонов от 60 000 ₽, ж/д адрес грузополучателя от 15 000 ₽, ПРР кранами КК-32 и КК-16/20, схемы крепления от 35 000 ₽, хранение, взвешивание, комплексная логистика. ☎ +7-903-335-24-47",
+    "Услуги САТРЭКС на станции Кряж: аренда полувагонов от 60 000 ₽, ж/д адрес от 15 000 ₽, ПРР кранами, схемы крепления от 35 000 ₽. ☎ +7-903-335-24-47",
   alternates: { canonical: "/uslugi/" },
   openGraph: {
     title: "Услуги железнодорожной логистики в Самаре",
@@ -45,12 +45,34 @@ const jsonLd = {
       "@type": "ItemList",
       name: "Услуги САТРЭКС",
       dateModified: "2026-12-09",
-      itemListElement: services.map((s, i) => ({
-        "@type": "ListItem",
-        position: i + 1,
-        name: s.h1,
-        url: `${site.url}/uslugi/${s.slug}/`,
-      })),
+      itemListElement: services.map((s, i) => {
+        const digits = s.price.replace(/\s/g, "").match(/\d+/);
+        return {
+          "@type": "ListItem",
+          position: i + 1,
+          name: s.h1,
+          url: `${site.url}/uslugi/${s.slug}/`,
+          item: {
+            "@type": "Service",
+            name: s.h1,
+            description: s.summary,
+            url: `${site.url}/uslugi/${s.slug}/`,
+            provider: { "@id": `${site.url}/#organization` },
+            ...(digits
+              ? {
+                  offers: {
+                    "@type": "Offer",
+                    priceSpecification: {
+                      "@type": "PriceSpecification",
+                      minPrice: Number(digits[0]),
+                      priceCurrency: "RUB",
+                    },
+                  },
+                }
+              : {}),
+          },
+        };
+      }),
     },
   ],
 };
@@ -153,17 +175,23 @@ export default function ServicesIndex() {
           .
         </p>
         <div className="mt-5 overflow-hidden rounded-2xl border border-white/10 bg-slate-900/50">
-          {priceList.map((p) => (
-            <div
-              key={p.service}
-              className="flex flex-col gap-1 border-b border-white/10 px-5 py-4 last:border-b-0 sm:flex-row sm:items-center sm:justify-between sm:gap-6"
-            >
-              <span className="text-sm text-slate-300">{p.service}</span>
-              <b className="text-sm font-semibold text-emerald-400 sm:text-right">
-                {p.price}
-              </b>
-            </div>
-          ))}
+          <table className="w-full border-collapse text-left">
+            <tbody>
+              {priceList.map((p) => (
+                <tr
+                  key={p.service}
+                  className="border-b border-white/10 last:border-b-0"
+                >
+                  <td className="px-5 py-4 text-sm text-slate-300">
+                    {p.service}
+                  </td>
+                  <td className="px-5 py-4 text-right text-sm font-semibold text-emerald-400">
+                    {p.price}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
         </div>
       </div>
 
@@ -184,18 +212,18 @@ export default function ServicesIndex() {
           </span>
         </Link>
         <Link
-          href="/uslugi/arenda-poluvagonov/"
+          href="/fotogalereya/"
           className="group flex flex-col rounded-2xl border border-white/10 bg-slate-900/50 p-6 transition hover:-translate-y-0.5 hover:border-emerald-500/50 hover:bg-slate-900"
         >
           <h2 className="text-lg font-semibold text-white">
-            Аренда полувагонов
+            Фотогалерея работ на станции Кряж
           </h2>
           <p className="mt-2 flex-1 text-sm text-slate-400">
-            Подача полувагонов под погрузку на станции Кряж, перевозка от
-            60 000 ₽.
+            26 фотографий погрузки и выгрузки вагонов, работы кранов КК-32 и
+            КК-16/20 и крепления негабарита на железнодорожных платформах.
           </p>
           <span className="mt-4 text-sm font-semibold text-emerald-400">
-            Условия →
+            Смотреть фото →
           </span>
         </Link>
       </div>
@@ -226,6 +254,12 @@ export default function ServicesIndex() {
           </a>
         </div>
       </div>
+      <p className="mt-6 max-w-3xl text-xs leading-relaxed text-slate-500">
+        Каталог составлен командой ООО «Самарская транспортная экспедиция» —
+        оператора грузового терминала на станции Кряж (код 639608) с 10-летним
+        опытом железнодорожной логистики. Цены актуализируются при изменении
+        тарифов РЖД.
+      </p>
       <PagePhotoGallery photos={pagePhotoSets.services} contained />
     </div>
   );
