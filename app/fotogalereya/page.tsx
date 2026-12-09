@@ -221,7 +221,7 @@ export default function FotoPage() {
               role="img"
               aria-label={p.alt}
               style={{
-                width: "100%",
+                width: `min(1600px, calc(100vw - 24px), calc(84vh * ${p.w / p.h}))`,
                 aspectRatio: `${p.w} / ${p.h}`,
                 backgroundImage: `url(${p.src})`,
                 backgroundSize: "contain",
