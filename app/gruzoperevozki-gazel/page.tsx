@@ -159,6 +159,7 @@ const jsonLd = {
         { "@type": "AdministrativeArea", name: "Самарская область" },
       ],
       url: "https://satrex.ru/gruzoperevozki-gazel/",
+      dateModified: "2026-12-09",
     },
     {
       "@type": "BreadcrumbList",
@@ -211,6 +212,9 @@ export default function GazelPage() {
           <b className="text-white">1,5 тонн</b>, дизель. Перевозки по Самаре и
           области для юридических лиц: цена договорная с НДС, без посредников,
           полный пакет документов.
+        </p>
+        <p className="mt-3 text-xs text-slate-500">
+          Обновлено: <time dateTime="2026-12-09">9 декабря 2026</time>
         </p>
         <div className="mt-6 flex flex-wrap gap-2">
           {["Дизель", "До 1,5 т", "Кузов 5,2 × 2 м", "Без тента", "Без посредников"].map(
@@ -413,17 +417,14 @@ export default function GazelPage() {
           Частые вопросы
         </h2>
         <div className="mt-6 space-y-2.5">
-          {faq.map(([q, a], i) => (
-            <details
+          {faq.map(([q, a]) => (
+            <article
               key={q}
-              open={i === 0}
               className="rounded-2xl border border-white/10 bg-slate-900/50 px-5 py-4"
             >
-              <summary className="cursor-pointer list-none pr-8 font-semibold text-white">
-                {q}
-              </summary>
-              <p className="mt-3 text-sm text-slate-400">{a}</p>
-            </details>
+              <h3 className="font-semibold text-white">{q}</h3>
+              <p className="mt-2 text-sm text-slate-400">{a}</p>
+            </article>
           ))}
         </div>
       </section>

@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Фотогалерея — погрузка и выгрузка вагонов на станции Кряж",
   description:
-    "Фото работ на станции Кряж: выгрузка полувагонов и платформ, погрузка экскаваторов, труб, металлоконструкций и ЖБИ кранами КК-32 и КК-16/20, крепление и отправка по сети РЖД.",
+    "Фото работ на станции Кряж: выгрузка полувагонов и платформ, погрузка экскаваторов, труб и ЖБИ кранами КК-32 и КК-16/20, отправка по сети РЖД.",
   alternates: { canonical: "/fotogalereya/" },
   openGraph: {
     title: "Фотогалерея — погрузка и выгрузка вагонов на станции Кряж",
@@ -13,9 +13,9 @@ export const metadata: Metadata = {
     url: "/fotogalereya/",
     images: [
       {
-        url: "/gallery/01.jpg",
-        width: 1536,
-        height: 1536,
+        url: "/gallery-og.jpg",
+        width: 1200,
+        height: 630,
         alt: "Погрузка железнодорожных вагонов на станции Кряж",
       },
     ],
@@ -43,14 +43,44 @@ const photos: Photo[] = [
   { n: 16, src: "/gallery/16.jpg", thumb: "/gallery/thumbs/16.jpg", alt: "Прием и разгрузка полувагонов с железобетонными трубами на станции Кряж", w: 1536, h: 1536 },
   { n: 17, src: "/gallery/17.jpg", thumb: "/gallery/thumbs/17.jpg", alt: "Погрузка железобетонных труб в автомобильный транспорт на открытой площадке", w: 1600, h: 2133 },
   { n: 18, src: "/gallery/18.jpg", thumb: "/gallery/thumbs/18.jpg", alt: "Выгрузка металлоконструкций из вагонов в Самаре грузовая станция Кряж", w: 1600, h: 765 },
-  { n: 19, src: "/gallery/19.jpg", thumb: "/gallery/thumbs/19.jpg", alt: "Погрузка железнодорожных вагонов на станции Кряж Кбш Жд", w: 1066, h: 510 },
-  { n: 20, src: "/gallery/20.jpg", thumb: "/gallery/thumbs/20.jpg", alt: "Станция погрузки вагонов Кряж Куйбышевская железная дорога", w: 1600, h: 764 },
-  { n: 21, src: "/gallery/21.jpg", thumb: "/gallery/thumbs/21.jpg", alt: "Выгрузка вагона с трубой большого диаметра на станции Жигулевское Море", w: 1066, h: 510 },
-  { n: 22, src: "/gallery/22.jpg", thumb: "/gallery/thumbs/22.jpg", alt: "Погрузка на ж/д платформы техники на колесном и гусеничном ходу", w: 1066, h: 510 },
-  { n: 23, src: "/gallery/23.jpg", thumb: "/gallery/thumbs/23.jpg", alt: "Выгрузка автомобильным краном трубной продукции из платформ-трубовозов", w: 1600, h: 766 },
-  { n: 24, src: "/gallery/24.jpg", thumb: "/gallery/thumbs/24.jpg", alt: "Погрузка и крепление экскаваторов на универсальных платформах", w: 1066, h: 510 },
-  { n: 25, src: "/gallery/25.jpg", thumb: "/gallery/thumbs/25.jpg", alt: "Погрузка и отправка трубоукладчика на жд платформе", w: 1066, h: 510 },
-  { n: 26, src: "/gallery/26.jpg", thumb: "/gallery/thumbs/26.jpg", alt: "Прием и выгрузка сцепа из 2-х универсальных жд платформ с железобетонными столбами", w: 1066, h: 510 },
+  { n: 19, src: "/gallery/19.jpg", thumb: "/gallery/thumbs/19.jpg", alt: "Закрепление гусеничного экскаватора CAT 325D на железнодорожной платформе растяжками у торцевой эстакады", w: 1066, h: 510 },
+  { n: 20, src: "/gallery/20.jpg", thumb: "/gallery/thumbs/20.jpg", alt: "Подъём многоосного полуприцепа автомобильным краном над железнодорожным вагоном", w: 1600, h: 764 },
+  { n: 21, src: "/gallery/21.jpg", thumb: "/gallery/thumbs/21.jpg", alt: "Сегмент трубы большого диаметра, закреплённый на крытом вагоне", w: 1066, h: 510 },
+  { n: 22, src: "/gallery/22.jpg", thumb: "/gallery/thumbs/22.jpg", alt: "Перевозка автобуса на железнодорожной платформе зимой", w: 1066, h: 510 },
+  { n: 23, src: "/gallery/23.jpg", thumb: "/gallery/thumbs/23.jpg", alt: "Крупный кольцевой элемент, установленный на железнодорожном транспортёре", w: 1600, h: 766 },
+  { n: 24, src: "/gallery/24.jpg", thumb: "/gallery/thumbs/24.jpg", alt: "Дорожная фреза CAT PM200 на железнодорожной платформе", w: 1066, h: 510 },
+  { n: 25, src: "/gallery/25.jpg", thumb: "/gallery/thumbs/25.jpg", alt: "Секции решётчатых металлоконструкций на железнодорожной платформе зимой", w: 1066, h: 510 },
+  { n: 26, src: "/gallery/26.jpg", thumb: "/gallery/thumbs/26.jpg", alt: "Крепление гусеничного крана на железнодорожной платформе зимой", w: 1066, h: 510 },
+];
+
+const photoGroups: {
+  title: string;
+  text: string;
+  href: string;
+  linkLabel: string;
+  ids: number[];
+}[] = [
+  {
+    title: "Погрузка техники и негабарита",
+    text: "Экскаваторы, трубоукладчики, дорожная техника, автобусы и гусеничные краны своим ходом по торцевой эстакаде и кранами — с креплением растяжками по схемам ТУ и НТУ.",
+    href: "/uslugi/negabaritnye-gruzy/",
+    linkLabel: "Перевозка негабаритных грузов",
+    ids: [3, 6, 7, 8, 9, 10, 14, 15, 19, 22, 23, 24, 26],
+  },
+  {
+    title: "Выгрузка труб, ЖБИ и металлоконструкций",
+    text: "Приём полувагонов с трубами большого диаметра и железобетоном, выгрузка козловыми кранами КК-32 и КК-16/20 на открытую площадку и перегрузка в автомобильный транспорт.",
+    href: "/uslugi/pogruzochno-razgruzochnye-raboty/",
+    linkLabel: "Погрузочно-разгрузочные работы",
+    ids: [2, 4, 5, 11, 12, 13, 16, 17, 18, 21, 25],
+  },
+  {
+    title: "Станция Кряж и инфраструктура",
+    text: "Грузовые операции на станции Кряж Куйбышевской железной дороги: подъездные пути, открытые площадки и фронт подачи вагонов.",
+    href: "/uslugi/arenda-poluvagonov/",
+    linkLabel: "Аренда полувагонов",
+    ids: [1, 20],
+  },
 ];
 
 const jsonLd = {
@@ -72,34 +102,24 @@ const jsonLd = {
       "@type": "ImageGallery",
       name: "Фотогалерея погрузочно-разгрузочных работ на станции Кряж",
       url: "https://satrex.ru/fotogalereya/",
-      image: [
-        { "@type": "ImageObject", contentUrl: `https://satrex.ru/gallery/01.jpg`, caption: "Погрузка железнодорожных вагонов на станции Кряж Кбш Жд", width: 1536, height: 1536 },
-        { "@type": "ImageObject", contentUrl: `https://satrex.ru/gallery/02.jpg`, caption: "Прием и выгрузка полувагона с трубой большого диаметра", width: 1600, height: 765 },
-        { "@type": "ImageObject", contentUrl: `https://satrex.ru/gallery/03.jpg`, caption: "Выгрузка жд платформы с экскаватором по торцевой эстакаде станции Кряж", width: 1600, height: 765 },
-        { "@type": "ImageObject", contentUrl: `https://satrex.ru/gallery/04.jpg`, caption: "Выгрузка козловым краном металлоконструкций на открытую площадку ст. Кряж", width: 1600, height: 764 },
-        { "@type": "ImageObject", contentUrl: `https://satrex.ru/gallery/05.jpg`, caption: "Выгрузка автомобильным краном трубной продукции из платформ-трубовозов", width: 1600, height: 766 },
-        { "@type": "ImageObject", contentUrl: `https://satrex.ru/gallery/06.jpg`, caption: "Погрузка автобуса-лаборатории на железнодорожную платформу", width: 1600, height: 765 },
-        { "@type": "ImageObject", contentUrl: `https://satrex.ru/gallery/07.jpg`, caption: "Погрузка и крепление экскаваторов на универсальных платформах", width: 1600, height: 765 },
-        { "@type": "ImageObject", contentUrl: `https://satrex.ru/gallery/08.jpg`, caption: "Прием колодцевого транспортёра с крупногабаритным грузом", width: 1536, height: 734 },
-        { "@type": "ImageObject", contentUrl: `https://satrex.ru/gallery/09.jpg`, caption: "Погрузка асфальтоукладчика по торцевой эстакаде грузовой станции Кряж", width: 1600, height: 765 },
-        { "@type": "ImageObject", contentUrl: `https://satrex.ru/gallery/10.jpg`, caption: "Погрузка и отправка трубоукладчика на жд платформе", width: 1066, height: 510 },
-        { "@type": "ImageObject", contentUrl: `https://satrex.ru/gallery/11.jpg`, caption: "Погрузка и отправка полувагона с ЖБИ на Дальний Восток", width: 1536, height: 1535 },
-        { "@type": "ImageObject", contentUrl: `https://satrex.ru/gallery/12.jpg`, caption: "Прием и выгрузка сцепа из 2-х универсальных жд платформ с железобетонными столбами", width: 1066, height: 510 },
-        { "@type": "ImageObject", contentUrl: `https://satrex.ru/gallery/13.jpg`, caption: "Выгрузка металлических конструкций из вагонов для строительства Кировского моста в Самаре", width: 1536, height: 1536 },
-        { "@type": "ImageObject", contentUrl: `https://satrex.ru/gallery/14.jpg`, caption: "Погрузка по торцевой эстакаде негабаритного H2200 бульдозера на ж/д платформу", width: 1536, height: 1536 },
-        { "@type": "ImageObject", contentUrl: `https://satrex.ru/gallery/15.jpg`, caption: "Погрузка шасси автомобильного крана на жд платформу ст. Кряж", width: 1536, height: 1536 },
-        { "@type": "ImageObject", contentUrl: `https://satrex.ru/gallery/16.jpg`, caption: "Прием и разгрузка полувагонов с железобетонными трубами на станции Кряж", width: 1536, height: 1536 },
-        { "@type": "ImageObject", contentUrl: `https://satrex.ru/gallery/17.jpg`, caption: "Погрузка железобетонных труб в автомобильный транспорт на открытой площадке", width: 1600, height: 2133 },
-        { "@type": "ImageObject", contentUrl: `https://satrex.ru/gallery/18.jpg`, caption: "Выгрузка металлоконструкций из вагонов в Самаре грузовая станция Кряж", width: 1600, height: 765 },
-        { "@type": "ImageObject", contentUrl: `https://satrex.ru/gallery/19.jpg`, caption: "Погрузка железнодорожных вагонов на станции Кряж Кбш Жд", width: 1066, height: 510 },
-        { "@type": "ImageObject", contentUrl: `https://satrex.ru/gallery/20.jpg`, caption: "Станция погрузки вагонов Кряж Куйбышевская железная дорога", width: 1600, height: 764 },
-        { "@type": "ImageObject", contentUrl: `https://satrex.ru/gallery/21.jpg`, caption: "Выгрузка вагона с трубой большого диаметра на станции Жигулевское Море", width: 1066, height: 510 },
-        { "@type": "ImageObject", contentUrl: `https://satrex.ru/gallery/22.jpg`, caption: "Погрузка на ж/д платформы техники на колесном и гусеничном ходу", width: 1066, height: 510 },
-        { "@type": "ImageObject", contentUrl: `https://satrex.ru/gallery/23.jpg`, caption: "Выгрузка автомобильным краном трубной продукции из платформ-трубовозов", width: 1600, height: 766 },
-        { "@type": "ImageObject", contentUrl: `https://satrex.ru/gallery/24.jpg`, caption: "Погрузка и крепление экскаваторов на универсальных платформах", width: 1066, height: 510 },
-        { "@type": "ImageObject", contentUrl: `https://satrex.ru/gallery/25.jpg`, caption: "Погрузка и отправка трубоукладчика на жд платформе", width: 1066, height: 510 },
-        { "@type": "ImageObject", contentUrl: `https://satrex.ru/gallery/26.jpg`, caption: "Прием и выгрузка сцепа из 2-х универсальных жд платформ с железобетонными столбами", width: 1066, height: 510 }
-      ],
+      dateModified: "2026-12-09",
+      author: {
+        "@type": "Organization",
+        "@id": "https://satrex.ru/#organization",
+        name: "САТРЭКС",
+      },
+      copyrightHolder: {
+        "@type": "Organization",
+        "@id": "https://satrex.ru/#organization",
+        name: "САТРЭКС",
+      },
+      image: photos.map((p) => ({
+        "@type": "ImageObject",
+        contentUrl: `https://satrex.ru${p.src}`,
+        caption: p.alt,
+        width: p.w,
+        height: p.h,
+      })),
     },
   ],
 };
@@ -129,42 +149,86 @@ export default function FotoPage() {
         работа козловых кранов КК-32 и КК-16/20, торцевая эстакада и крепление
         негабарита. Нажмите на фото, чтобы открыть его крупнее.
       </p>
+      <p className="mt-3 max-w-3xl leading-relaxed text-slate-300">
+        На фотографиях — повседневные операции терминала: выгрузка полувагонов
+        с трубами большого диаметра и ЖБИ, приём платформ с экскаваторами и
+        трубоукладчиками по торцевой эстакаде, погрузка техники своим ходом и
+        козловыми кранами КК-32 и КК-16/20, крепление металлоконструкций и
+        отправка грузов по сети РЖД — от Урала и Сибири до Дальнего Востока и
+        Крайнего Севера. Подписи под фотографиями уточняют груз и операцию;
+        так выглядит работа грузовой станции Кряж без постановки и ретуши.
+        Отдельные кадры показывают крепление техники растяжками, подъём
+        полуприцепов автокраном и погрузку гусеничных машин зимой. Площадка
+        терминала принимает грузы с вагонов и автотранспорта, хранит их под
+        охраной и выдаёт по заявкам.
+      </p>
+      <p className="mt-3 text-xs text-slate-500">
+        Обновлено: <time dateTime="2026-12-09">9 декабря 2026</time>
+      </p>
 
-      <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {photos.map((p) => (
-          <figure
-            key={p.n}
-            className="group overflow-hidden rounded-2xl border border-white/10 bg-slate-900/50"
-          >
-            <a
-              href={`#photo-${p.n}`}
-              className="block overflow-hidden"
-              aria-label={`Открыть фото: ${p.alt}`}
+      {photoGroups.map((g) => (
+        <section key={g.title} className="mt-12">
+          <h2 className="text-2xl font-bold text-white">{g.title}</h2>
+          <p className="mt-2 max-w-3xl text-slate-400">
+            {g.text}{" "}
+            <Link
+              href={g.href}
+              className="font-semibold text-emerald-400 transition hover:text-emerald-300"
             >
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src={p.thumb}
-                alt={p.alt}
-                width={800}
-                height={Math.round((800 * p.h) / p.w)}
-                loading={p.n <= 3 ? "eager" : "lazy"}
-                decoding="async"
-                className="aspect-[4/3] w-full object-cover transition duration-300 group-hover:scale-[1.03]"
-              />
-            </a>
-            <figcaption className="px-3 py-2 text-xs leading-snug text-slate-400">
-              {p.alt}
-            </figcaption>
-          </figure>
-        ))}
-      </div>
+              {g.linkLabel} →
+            </Link>
+          </p>
+          <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {photos
+              .filter((p) => g.ids.includes(p.n))
+              .map((p) => (
+                <figure
+                  key={p.n}
+                  className="group overflow-hidden rounded-2xl border border-white/10 bg-slate-900/50"
+                >
+                  <a
+                    href={`#photo-${p.n}`}
+                    className="block overflow-hidden"
+                    aria-label={`Открыть фото: ${p.alt}`}
+                  >
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      src={p.thumb}
+                      srcSet={`${p.thumb} 800w, ${p.src} ${p.w}w`}
+                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"
+                      alt={p.alt}
+                      width={800}
+                      height={Math.round((800 * p.h) / p.w)}
+                      loading={p.n <= 3 ? "eager" : "lazy"}
+                      decoding="async"
+                      className="aspect-[4/3] w-full object-cover transition duration-300 group-hover:scale-[1.03]"
+                    />
+                  </a>
+                  <figcaption className="px-3 py-2 text-xs leading-snug text-slate-400">
+                    {p.alt}
+                  </figcaption>
+                </figure>
+              ))}
+          </div>
+        </section>
+      ))}
 
       {photos.map((p) => (
         <div key={`lb-${p.n}`} id={`photo-${p.n}`} className="lightbox">
           <a href="#" className="lightbox__backdrop" aria-label="Закрыть просмотр" />
           <figure className="lightbox__content">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={p.src} alt={p.alt} loading="lazy" decoding="async" />
+            <div
+              role="img"
+              aria-label={p.alt}
+              style={{
+                width: "100%",
+                aspectRatio: `${p.w} / ${p.h}`,
+                backgroundImage: `url(${p.src})`,
+                backgroundSize: "contain",
+                backgroundPosition: "center",
+                backgroundRepeat: "no-repeat",
+              }}
+            />
             <figcaption>{p.alt}</figcaption>
           </figure>
           <a href="#" className="lightbox__close" aria-label="Закрыть">

@@ -112,6 +112,7 @@ const jsonLd = {
       name: site.name,
       url: `${site.url}/`,
       inLanguage: "ru-RU",
+      dateModified: "2026-12-09",
       publisher: { "@id": `${site.url}/#organization` },
     },
     {
@@ -835,6 +836,13 @@ export default function Home() {
               </p>
             </div>
           </div>
+          <p className="mt-8 max-w-3xl text-sm leading-relaxed text-slate-500">
+            Материалы сайта готовит команда ООО «Самарская транспортная
+            экспедиция» — оператора грузового терминала на станции Кряж (код
+            639608) с 10-летним опытом железнодорожной логистики. Цены и
+            условия актуализируются при изменении тарифов РЖД. Обновлено:{" "}
+            <time dateTime="2026-12-09">9 декабря 2026</time>.
+          </p>
         </div>
       </section>
       <PagePhotoGallery photos={pagePhotoSets.home} />
