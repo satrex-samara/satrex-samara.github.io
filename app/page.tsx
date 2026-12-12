@@ -112,7 +112,7 @@ const jsonLd = {
       name: site.name,
       url: `${site.url}/`,
       inLanguage: "ru-RU",
-      dateModified: "2026-12-09",
+      dateModified: "2026-12-12",
       publisher: { "@id": `${site.url}/#organization` },
     },
     {
@@ -603,7 +603,9 @@ export default function Home() {
           </div>
           <p className="mt-3 text-sm text-slate-400">
             Не знаете, какой вагон нужен? Позвоните — подберём подвижной состав и
-            рассчитаем тариф.
+            рассчитаем тариф. Массу груза считайте с упаковкой и крепёжными материалами:
+            именно она определяет, влезает ли партия в грузоподъёмность вагона, — для
+            северных и дальних отправок упаковка может занимать заметную долю объёма.
           </p>
         </div>
       </section>
@@ -635,6 +637,9 @@ export default function Home() {
                     <th scope="col" className="px-5 py-4 font-semibold">
                       Грузоподъёмность
                     </th>
+                    <th scope="col" className="px-5 py-4 font-semibold">
+                      Наружные габариты, Д × Ш × В
+                    </th>
                   </tr>
                 </thead>
                 <tbody>
@@ -643,6 +648,9 @@ export default function Home() {
                       <td className="px-5 py-4 font-medium text-white">{c.type}</td>
                       <td className="whitespace-nowrap px-5 py-4 text-emerald-400">
                         {c.payload}
+                      </td>
+                      <td className="whitespace-nowrap px-5 py-4 text-slate-300">
+                        {c.size}
                       </td>
                     </tr>
                   ))}
@@ -718,6 +726,65 @@ export default function Home() {
               </div>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* North */}
+      <section id="north" className="reveal border-b border-white/10 bg-slate-900/30 scroll-mt-20">
+        <div className="mx-auto max-w-6xl px-4 py-16">
+          <p className="text-sm font-semibold uppercase tracking-widest text-emerald-400">
+            Крайний Север
+          </p>
+          <h2 className="mt-2 text-3xl font-bold text-white">
+            На Север — с учётом сезона
+          </h2>
+          <p className="mt-3 max-w-3xl text-slate-400">
+            Железная дорога из Самары работает круглый год, а финальный отрезок до
+            посёлков без круглогодичной дороги идёт по сезону: зимой по зимнику, летом
+            рекой. Собственного северного флота у нас нет — ж/д плечо, упаковку и
+            накопление партии на станции Кряж обеспечиваем мы, а сезонный отрезок
+            стыкуем с перевозчиками под вашу точку.
+          </p>
+          <div className="mt-8 grid gap-4 md:grid-cols-3">
+            <div className="card rounded-2xl border border-white/10 bg-slate-900/50 p-5">
+              <h3 className="flex items-center gap-2 font-semibold text-white">
+                <Icon name="train" className="h-4 w-4 text-emerald-400" />
+                Ж/Д до северного узла
+              </h3>
+              <p className="mt-2 text-sm leading-relaxed text-slate-400">
+                Вагоном доставляем в Лабытнанги, Усинск, Ноябрьск, Новый Уренгой и
+                Нижневартовск: подача вагона на Кряж — 1–3 рабочих дня.
+              </p>
+            </div>
+            <div className="card rounded-2xl border border-white/10 bg-slate-900/50 p-5">
+              <h3 className="flex items-center gap-2 font-semibold text-white">
+                <Icon name="clock" className="h-4 w-4 text-emerald-400" />
+                Зимник и навигация
+              </h3>
+              <p className="mt-2 text-sm leading-relaxed text-slate-400">
+                Даты открытия и закрытия зимних автодорог каждый сезон свои. Главное —
+                успеть привести партию в узел до закрытия окна, иначе — ожидание
+                следующего сезона.
+              </p>
+            </div>
+            <div className="card rounded-2xl border border-white/10 bg-slate-900/50 p-5">
+              <h3 className="flex items-center gap-2 font-semibold text-white">
+                <Icon name="box" className="h-4 w-4 text-emerald-400" />
+                Упаковка и накопление
+              </h3>
+              <p className="mt-2 text-sm leading-relaxed text-slate-400">
+                Деревянная обрешётка, пакетирование труб и металла, влагозащита.
+                Партию копим на площадке и выдаём по мере готовности к сезонному окну.
+              </p>
+            </div>
+          </div>
+          <Link
+            href="/gruzoperevozki-na-sever/"
+            className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-emerald-400 transition hover:text-emerald-300"
+          >
+            Грузоперевозки на Крайний Север из Самары: узлы, сезоны, упаковка и цены
+            <Icon name="arrow" className="h-4 w-4" />
+          </Link>
         </div>
       </section>
 
@@ -841,7 +908,7 @@ export default function Home() {
             экспедиция» — оператора грузового терминала на станции Кряж (код
             639608) с 10-летним опытом железнодорожной логистики. Цены и
             условия актуализируются при изменении тарифов РЖД. Обновлено:{" "}
-            <time dateTime="2026-12-09">9 декабря 2026</time>.
+            <time dateTime="2026-12-12">12 декабря 2026</time>.
           </p>
         </div>
       </section>

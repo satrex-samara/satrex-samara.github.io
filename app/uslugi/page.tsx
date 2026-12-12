@@ -44,7 +44,7 @@ const jsonLd = {
     {
       "@type": "ItemList",
       name: "Услуги САТРЭКС",
-      dateModified: "2026-12-09",
+      dateModified: "2026-12-12",
       itemListElement: services.map((s, i) => {
         const digits = s.price.replace(/\s/g, "").match(/\d+/);
         return {
@@ -102,7 +102,7 @@ export default function ServicesIndex() {
         автотранспортом. Ниже — все направления и ориентировочные цены.
       </p>
       <p className="mt-3 text-xs text-slate-500">
-        Обновлено: <time dateTime="2026-12-09">9 декабря 2026</time>
+        Обновлено: <time dateTime="2026-12-12">12 декабря 2026</time>
       </p>
 
       <h2 className="mt-10 text-2xl font-bold text-white">
@@ -227,6 +227,24 @@ export default function ServicesIndex() {
           </span>
         </Link>
       </div>
+
+      <Link
+        href="/gruzoperevozki-na-sever/"
+        className="group mt-6 flex flex-col gap-1 rounded-2xl border border-emerald-500/30 bg-emerald-500/5 p-6 transition hover:border-emerald-400/60 hover:bg-emerald-500/10 md:flex-row md:items-center md:justify-between"
+      >
+        <span>
+          <span className="block text-lg font-semibold text-white">
+            Грузоперевозки на Крайний Север из Самары
+          </span>
+          <span className="mt-1 block text-sm text-slate-400">
+            Вагонное плечо до узлов — Лабытнанги, Усинск, Ноябрьск, — упаковка и
+            накопление партии, стыковка зимника и навигации. Узлы, сезоны и цены.
+          </span>
+        </span>
+        <span className="shrink-0 text-sm font-semibold text-emerald-400">
+          Подробнее →
+        </span>
+      </Link>
 
       <div className="mt-6 rounded-2xl border border-emerald-500/40 bg-emerald-500/10 p-6 md:p-8">
         <h2 className="text-2xl font-bold text-white">

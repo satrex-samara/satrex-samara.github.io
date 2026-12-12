@@ -182,6 +182,14 @@ export default function RootLayout({ children }: { children: ReactNode }) {
                 <li>
                   <Link
                     className="transition hover:text-white"
+                    href="/gruzoperevozki-na-sever/"
+                  >
+                    На Крайний Север
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    className="transition hover:text-white"
                     href="/fotogalereya/"
                   >
                     Фотогалерея
