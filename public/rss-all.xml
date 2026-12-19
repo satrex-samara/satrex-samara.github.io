@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>САТРЭКС — Услуги и разделы сайта</title>
+    <link>https://satrex.ru/</link>
+    <description>Все разделы САТРЭКС: ж/д услуги на станции Кряж (Самара), автоперевозки Газелью, грузоперевозки на Крайний Север, фотогалерея и 9 подразделов услуг.</description>
+    <language>ru</language>
+    <lastBuildDate>2026-12-12T00:00:00+03:00</lastBuildDate>
+    <generator>satrex-rss-generator</generator>
+    <atom:link href="https://satrex.ru/rss-all.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Главная: железнодорожные грузоперевозки в Самаре</title>
+      <link>https://satrex.ru/</link>
+      <guid isPermaLink="false">satrex-section-home</guid>
+      <description><![CDATA[<p>Приём и отправка грузов, полувагоны и платформы, подача и уборка вагонов, погрузочно-разгрузочные работы и комплексная логистика по сети РЖД. Собственные подъездные пути и прямые договоры с РЖД. База — станция Кряж (код 639608), Куйбышевская ЖД.</p><p><b>Цена/условия:</b> —</p><p><a href="https://satrex.ru/">Подробнее на сайте</a></p>]]></description>
+      <category>Главная</category>
+      <pubDate>2026-12-12T00:00:00+03:00</pubDate>
+    </item>
+    <item>
+      <title>Услуги: девять направлений от вагона до полного цикла</title>
+      <link>https://satrex.ru/uslugi/</link>
+      <guid isPermaLink="false">satrex-section-uslugi</guid>
+      <description><![CDATA[<p>Аренда полувагонов, перевозка негабарита, железнодорожный адрес, ПРР, терминально-складские услуги, подача/уборка вагонов, взвешивание, схемы погрузки и комплексное обслуживание. Полный цикл на станции Кряж.</p><p><b>Цена/условия:</b> —</p><p><a href="https://satrex.ru/uslugi/">Подробнее на сайте</a></p>]]></description>
+      <category>Услуги</category>
+      <pubDate>2026-12-12T00:00:00+03:00</pubDate>
+    </item>
+    <item>
+      <title>Автоперевозки: грузоперевозки бортовой Газелью</title>
+      <link>https://satrex.ru/gruzoperevozki-gazel/</link>
+      <guid isPermaLink="false">satrex-section-gazel</guid>
+      <description><![CDATA[<p>Открытая бортовая Газель 5,2 × 2 м, до 1,5 т, дизель. Самара и область: строительные материалы, оборудование, паллеты, переезды юрлиц. Безнал с НДС, ТН и счёт-фактура. Погрузка краном/погрузчиком. Минимум 2 часа по Самаре.</p><p><b>Цена/условия:</b> договорная, с НДС</p><p><a href="https://satrex.ru/gruzoperevozki-gazel/">Подробнее на сайте</a></p>]]></description>
+      <category>Направления</category>
+      <pubDate>2026-12-12T00:00:00+03:00</pubDate>
+    </item>
+    <item>
+      <title>Грузоперевозки на Крайний Север из Самары по ЖД</title>
+      <link>https://satrex.ru/gruzoperevozki-na-sever/</link>
+      <guid isPermaLink="false">satrex-section-north</guid>
+      <description><![CDATA[<p>Вагонное плечо со станции Кряж к северным узлам: Лабытнанги, Усинск, Ноябрьск, Новый Уренгой, Нижневартовск. Стыковка зимника/реки, упаковка и накопление партии. Собственного флота нет — финальный сезонный отрезок стыкуем с перевозчиками. Полувагон от 60 000 ₽.</p><p><b>Цена/условия:</b> —</p><p><a href="https://satrex.ru/gruzoperevozki-na-sever/">Подробнее на сайте</a></p>]]></description>
+      <category>Направления</category>
+      <pubDate>2026-12-12T00:00:00+03:00</pubDate>
+    </item>
+    <item>
+      <title>Фотогалерея работ на станции Кряж</title>
+      <link>https://satrex.ru/fotogalereya/</link>
+      <guid isPermaLink="false">satrex-section-gallery</guid>
+      <description><![CDATA[<p>26 фотографий грузовой станции Кряж: выгрузка полувагонов и платформ, погрузка экскаваторов, труб и металлоконструкций, работа кранов КК-32 и КК-16/20, крепление негабарита, торцевая эстакада.</p><p><b>Цена/условия:</b> —</p><p><a href="https://satrex.ru/fotogalereya/">Подробнее на сайте</a></p>]]></description>
+      <category>Фотогалерея</category>
+      <pubDate>2026-12-12T00:00:00+03:00</pubDate>
+    </item>
+    <item>
+      <title>Аренда полувагонов в Самаре</title>
+      <link>https://satrex.ru/uslugi/arenda-poluvagonov/</link>
+      <guid isPermaLink="false">satrex-usluga-arenda-poluvagonov</guid>
+      <description><![CDATA[<p>Полувагоны 68–70 т под ЖБИ, металл, лес и стройматериалы — с погрузкой, креплением и документами на станции Кряж. Подача — 1–3 рабочих дня.</p><p><b>Цена/условия:</b> от 60 000 ₽</p><p><a href="https://satrex.ru/uslugi/arenda-poluvagonov/">Подробнее на сайте</a></p>]]></description>
+      <category>Услуга</category>
+      <pubDate>2026-12-12T00:00:00+03:00</pubDate>
+    </item>
+    <item>
+      <title>Перевозка негабаритных и тяжеловесных грузов по железной дороге</title>
+      <link>https://satrex.ru/uslugi/negabaritnye-gruzy/</link>
+      <guid isPermaLink="false">satrex-usluga-negabaritnye-gruzy</guid>
+      <description><![CDATA[<p>Платформы, транспортёры и схемы крепления под технику, модульные здания и сверхнегабарит — с согласованием РЖД.</p><p><b>Цена/условия:</b> по запросу</p><p><a href="https://satrex.ru/uslugi/negabaritnye-gruzy/">Подробнее на сайте</a></p>]]></description>
+      <category>Услуга</category>
+      <pubDate>2026-12-12T00:00:00+03:00</pubDate>
+    </item>
+    <item>
+      <title>Железнодорожный адрес грузополучателя в Самаре</title>
+      <link>https://satrex.ru/uslugi/zheleznodorozhnyj-adres/</link>
+      <guid isPermaLink="false">satrex-usluga-zheleznodorozhnyj-adres</guid>
+      <description><![CDATA[<p>Примем вагон на наш адрес на ст. Кряж: выгрузка, ответственное хранение и выдача автотранспортом. Реквизиты: код станции 639608, ЕЛС 1005368550.</p><p><b>Цена/условия:</b> от 15 000 ₽</p><p><a href="https://satrex.ru/uslugi/zheleznodorozhnyj-adres/">Подробнее на сайте</a></p>]]></description>
+      <category>Услуга</category>
+      <pubDate>2026-12-12T00:00:00+03:00</pubDate>
+    </item>
+    <item>
+      <title>Погрузочно-разгрузочные работы в Самаре</title>
+      <link>https://satrex.ru/uslugi/pogruzochno-razgruzochnye-raboty/</link>
+      <guid isPermaLink="false">satrex-usluga-pogruzochno-razgruzochnye-raboty</guid>
+      <description><![CDATA[<p>Два козловых крана КК-32 и КК-16/20, торцевая эстакада и повышенный путь: схема «вагон — площадка — автомобиль».</p><p><b>Цена/условия:</b> по запросу</p><p><a href="https://satrex.ru/uslugi/pogruzochno-razgruzochnye-raboty/">Подробнее на сайте</a></p>]]></description>
+      <category>Услуга</category>
+      <pubDate>2026-12-12T00:00:00+03:00</pubDate>
+    </item>
+    <item>
+      <title>Терминально-складские услуги в Самаре</title>
+      <link>https://satrex.ru/uslugi/terminalno-skladskie-uslugi/</link>
+      <guid isPermaLink="false">satrex-usluga-terminalno-skladskie-uslugi</guid>
+      <description><![CDATA[<p>Открытая площадка рядом со станцией: приём с вагонов и авто, хранение, упаковка, выдача частями, охрана 24/7.</p><p><b>Цена/условия:</b> по запросу</p><p><a href="https://satrex.ru/uslugi/terminalno-skladskie-uslugi/">Подробнее на сайте</a></p>]]></description>
+      <category>Услуга</category>
+      <pubDate>2026-12-12T00:00:00+03:00</pubDate>
+    </item>
+    <item>
+      <title>Подача и уборка вагонов в Самаре</title>
+      <link>https://satrex.ru/uslugi/podacha-uborka-vagonov/</link>
+      <guid isPermaLink="false">satrex-usluga-podacha-uborka-vagonov</guid>
+      <description><![CDATA[<p>Собственные подъездные пути и договоры с РЖД: подача под операции, уборка, зачистка и переадресация порожняка.</p><p><b>Цена/условия:</b> по запросу</p><p><a href="https://satrex.ru/uslugi/podacha-uborka-vagonov/">Подробнее на сайте</a></p>]]></description>
+      <category>Услуга</category>
+      <pubDate>2026-12-12T00:00:00+03:00</pubDate>
+    </item>
+    <item>
+      <title>Взвешивание грузов в Самаре</title>
+      <link>https://satrex.ru/uslugi/vzveshivanie-gruzov/</link>
+      <guid isPermaLink="false">satrex-usluga-vzveshivanie-gruzov</guid>
+      <description><![CDATA[<p>Контроль массы вагонов и авто до и после погрузки: документы для РЖД, исключение перегруза и споров.</p><p><b>Цена/условия:</b> по запросу</p><p><a href="https://satrex.ru/uslugi/vzveshivanie-gruzov/">Подробнее на сайте</a></p>]]></description>
+      <category>Услуга</category>
+      <pubDate>2026-12-12T00:00:00+03:00</pubDate>
+    </item>
+    <item>
+      <title>Разработка схем погрузки и крепления грузов</title>
+      <link>https://satrex.ru/uslugi/shemy-pogruzki/</link>
+      <guid isPermaLink="false">satrex-usluga-shemy-pogruzki</guid>
+      <description><![CDATA[<p>Эскизы, чертежи и расчёты размещения и крепления по ТУ и НТУ, подбор подвижного состава и утверждение в РЖД. Согласование 3–7 дней.</p><p><b>Цена/условия:</b> от 35 000 ₽</p><p><a href="https://satrex.ru/uslugi/shemy-pogruzki/">Подробнее на сайте</a></p>]]></description>
+      <category>Услуга</category>
+      <pubDate>2026-12-12T00:00:00+03:00</pubDate>
+    </item>
+    <item>
+      <title>Комплексное транспортное обслуживание в Самаре</title>
+      <link>https://satrex.ru/uslugi/kompleksnaya-logistika/</link>
+      <guid isPermaLink="false">satrex-usluga-kompleksnaya-logistika</guid>
+      <description><![CDATA[<p>Один договор на всю цепочку: вагоны, ПРР, хранение, документы, таможенное оформление и страхование груза.</p><p><b>Цена/условия:</b> по запросу</p><p><a href="https://satrex.ru/uslugi/kompleksnaya-logistika/">Подробнее на сайте</a></p>]]></description>
+      <category>Услуга</category>
+      <pubDate>2026-12-12T00:00:00+03:00</pubDate>
+    </item>
+  </channel>
+</rss>
