@@ -90,7 +90,7 @@ export default async function ServicePage({
       serviceType: s.h1,
       description: s.description,
       url: `${site.url}/uslugi/${slug}/`,
-      dateModified: "2026-12-09",
+      dateModified: "2026-12-19",
       areaServed: ["Самара", "Самарская область", "Россия", "СНГ"],
       provider: {
         "@type": "LocalBusiness",
@@ -159,7 +159,7 @@ export default async function ServicePage({
           <p className="mt-4 text-2xl font-bold text-emerald-400">{s.price}</p>
           <p className="mt-2 text-xs text-slate-500">
             Обновлено:{" "}
-            <time dateTime="2026-12-09">9 декабря 2026</time>
+            <time dateTime="2026-12-19">19 декабря 2026</time>
           </p>
 
           <div className="mt-6 max-w-3xl space-y-4 text-slate-300">
@@ -175,7 +175,7 @@ export default async function ServicePage({
           </p>
           <p className="mt-2 text-sm text-slate-300">
             Рассчитаем стоимость и сроки по вашему грузу. Ответим в рабочее
-            время: {contacts.hours.replace(": ", ", ")}.
+            время ({contacts.hours.replace(": ", ", ")}).
           </p>
           <a
             href={contacts.phoneHref}
@@ -290,9 +290,9 @@ export default async function ServicePage({
         </Link>
       </p>
       <p className="mt-6 max-w-3xl text-xs leading-relaxed text-slate-500">
-        Материал подготовлен командой ООО «Самарская транспортная экспедиция» —
-        оператора грузового терминала на станции Кряж (код 639608) с 10-летним
-        опытом железнодорожной логистики. Цены и условия актуализируются при
+        Материал подготовлен командой ООО «Самарская транспортная экспедиция»
+        (оператор грузового терминала на станции Кряж, код 639608; опыт
+        железнодорожной логистики — 10 лет). Цены и условия актуализируются при
         изменении тарифов РЖД и указаны на дату обновления страницы.
       </p>
       <PagePhotoGallery photos={photos} contained />

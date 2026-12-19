@@ -150,8 +150,8 @@ export default function RootLayout({ children }: { children: ReactNode }) {
               </p>
               <p className="mt-3 text-sm text-slate-400">
                 Транспортно-логистический комплекс на грузовой станции Кряж
-                Куйбышевской ЖД. Приём, отправка и хранение грузов, ПРР и
-                комплексная логистика по всей сети РЖД.
+                Куйбышевской ЖД. Мы принимаем и отправляем грузы, храним их,
+                выполняем ПРР и обеспечиваем комплексную логистику по всей сети РЖД.
               </p>
             </div>
 
@@ -239,7 +239,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           <div className="border-t border-white/10">
             <div className="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-6 text-sm text-slate-400 md:flex-row md:items-center md:justify-between">
               <p>
-                © <CurrentYear /> САТРЭКС, Самара. Грузовая станция Кряж Кбш ЖД.
+                © <CurrentYear /> САТРЭКС, Самара. Грузовая станция Кряж Куйбышевской ЖД.
               </p>
               <p>Железнодорожные грузоперевозки · Самара · Куйбышевская ЖД</p>
             </div>
