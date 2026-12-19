@@ -47,7 +47,6 @@ const nextConfig: NextConfig = {
               permanent: true,
             },
             { source: "/foto", destination: "/", permanent: true },
-            { source: "/gruzoperevozki-gazel", destination: "/", permanent: true },
             { source: "/contacts", destination: "/#contacts", permanent: true },
             { source: "/zayavka", destination: "/#contacts", permanent: true },
             { source: "/links", destination: "/", permanent: true },

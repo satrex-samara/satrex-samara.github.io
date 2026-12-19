@@ -8,7 +8,7 @@ test("homepage shows contact phone", async ({ page }) => {
 test("homepage terminal photo uses a local responsive image", async ({ page }) => {
   await page.goto("/");
   const image = page.getByRole("img", {
-    name: "Автокран выгружает крупногабаритную технику с железнодорожной платформы на станции Кряж",
+    name: "Подъём многоосного полуприцепа автомобильным краном над железнодорожным вагоном",
   });
 
   await expect(image).toHaveAttribute("loading", "eager");
@@ -65,7 +65,7 @@ test("mobile contact actions and footer links have usable targets", async ({
 test("service page renders price and FAQ", async ({ page }) => {
   await page.goto("/uslugi/arenda-poluvagonov/");
   await expect(page.locator("h1")).toBeVisible();
-  await expect(page.getByText("от 60 000 ₽")).toBeVisible();
+  await expect(page.getByText("от 60 000 ₽", { exact: true })).toBeVisible();
 });
 
 test("cookie banner shows, accepts and stays hidden", async ({ page }) => {
@@ -96,19 +96,18 @@ test("privacy policy page opens from footer", async ({ page }) => {
 
 test("railway address page shows consignee requisites", async ({ page }) => {
   await page.goto("/uslugi/zheleznodorozhnyj-adres/");
-  await expect(page.getByText("639608")).toBeVisible();
-  await expect(page.getByText("Код ЕЛС")).toBeVisible();
-  await expect(page.getByText("1005368550")).toBeVisible();
+  await expect(page.getByText("639608", { exact: true })).toBeVisible();
+  await expect(page.getByText("Код ЕЛС", { exact: true })).toBeVisible();
+  await expect(page.getByText("1005368550", { exact: true })).toBeVisible();
 });
 
 test("page-specific photo galleries use distinct local images", async ({
   page,
 }) => {
-  // next.config redirects the Gazelle route in dev.
-  // Its static export is checked separately.
   const photoPages = [
     { path: "/", ids: [14, 3] },
     { path: "/uslugi/", ids: [4, 2] },
+    { path: "/gruzoperevozki-gazel/", ids: [17] },
     { path: "/privacy/", ids: [11] },
     { path: "/uslugi/arenda-poluvagonov/", ids: [1, 16] },
     { path: "/uslugi/negabaritnye-gruzy/", ids: [8, 22] },

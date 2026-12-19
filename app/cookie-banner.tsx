@@ -7,7 +7,13 @@ export default function CookieBanner() {
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
-    if (localStorage.getItem("cookie-consent")) return;
+    let accepted = false;
+    try {
+      accepted = Boolean(localStorage.getItem("cookie-consent"));
+    } catch {
+      // Storage can be unavailable (private mode, blocked cookies): show the banner.
+    }
+    if (accepted) return;
     const id = window.setTimeout(() => setVisible(true), 0);
     return () => window.clearTimeout(id);
   }, []);
@@ -32,7 +38,11 @@ export default function CookieBanner() {
           type="button"
           className="shrink-0 rounded-lg bg-emerald-500 px-5 py-2 font-semibold text-slate-950 transition hover:bg-emerald-400"
           onClick={() => {
-            localStorage.setItem("cookie-consent", new Date().toISOString());
+            try {
+              localStorage.setItem("cookie-consent", new Date().toISOString());
+            } catch {
+              // Storage is unavailable: hide the banner for the current page view.
+            }
             setVisible(false);
           }}
         >

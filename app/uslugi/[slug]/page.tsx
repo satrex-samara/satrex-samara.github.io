@@ -36,6 +36,12 @@ export async function generateMetadata({
         },
       ],
     },
+    twitter: {
+      card: "summary_large_image",
+      title: s.title,
+      description: s.description,
+      images: ["/og.png"],
+    },
   };
 }
 
@@ -169,7 +175,7 @@ export default async function ServicePage({
           </p>
           <p className="mt-2 text-sm text-slate-300">
             Рассчитаем стоимость и сроки по вашему грузу. Ответим в рабочее
-            время: {contacts.hours}.
+            время: {contacts.hours.replace(": ", ", ")}.
           </p>
           <a
             href={contacts.phoneHref}

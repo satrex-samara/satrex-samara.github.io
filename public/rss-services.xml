@@ -3,7 +3,7 @@
   <channel>
     <title>САТРЭКС — Услуги и разделы (/uslugi/)</title>
     <link>https://satrex.ru/uslugi/</link>
-    <description>Девять направлений услуг + ставки из блока «Стоимость услуг».</description>
+    <description>Девять направлений услуг и ставки из блока «Стоимость услуг».</description>
     <language>ru</language>
     <lastBuildDate>2026-12-12T00:00:00+03:00</lastBuildDate>
     <generator>satrex-rss-generator</generator>
@@ -28,7 +28,7 @@
       <title>Железнодорожный адрес грузополучателя в Самаре</title>
       <link>https://satrex.ru/uslugi/zheleznodorozhnyj-adres/</link>
       <guid isPermaLink="false">satrex-usluga-zheleznodorozhnyj-adres</guid>
-      <description><![CDATA[<p>Примем вагон на наш адрес на ст. Кряж: выгрузка, ответственное хранение и выдача автотранспортом. Реквизиты: код станции 639608, ЕЛС 1005368550.</p><p><b>Цена/условия:</b> от 15 000 ₽</p><p><a href="https://satrex.ru/uslugi/zheleznodorozhnyj-adres/">Подробнее на сайте</a></p>]]></description>
+      <description><![CDATA[<p>Примем вагон на наш адрес на станции Кряж: выгрузка, ответственное хранение и выдача автотранспортом. Реквизиты: код станции 639608, ЕЛС 1005368550.</p><p><b>Цена/условия:</b> от 15 000 ₽</p><p><a href="https://satrex.ru/uslugi/zheleznodorozhnyj-adres/">Подробнее на сайте</a></p>]]></description>
       <category>Услуга</category>
       <pubDate>2026-12-12T00:00:00+03:00</pubDate>
     </item>
@@ -44,7 +44,7 @@
       <title>Терминально-складские услуги в Самаре</title>
       <link>https://satrex.ru/uslugi/terminalno-skladskie-uslugi/</link>
       <guid isPermaLink="false">satrex-usluga-terminalno-skladskie-uslugi</guid>
-      <description><![CDATA[<p>Открытая площадка рядом со станцией: приём с вагонов и авто, хранение, упаковка, выдача частями, охрана 24/7.</p><p><b>Цена/условия:</b> по запросу</p><p><a href="https://satrex.ru/uslugi/terminalno-skladskie-uslugi/">Подробнее на сайте</a></p>]]></description>
+      <description><![CDATA[<p>Открытая площадка рядом со станцией: приём с вагонов и автотранспорта, хранение, упаковка, выдача частями, охрана 24/7.</p><p><b>Цена/условия:</b> по запросу</p><p><a href="https://satrex.ru/uslugi/terminalno-skladskie-uslugi/">Подробнее на сайте</a></p>]]></description>
       <category>Услуга</category>
       <pubDate>2026-12-12T00:00:00+03:00</pubDate>
     </item>
@@ -60,7 +60,7 @@
       <title>Взвешивание грузов в Самаре</title>
       <link>https://satrex.ru/uslugi/vzveshivanie-gruzov/</link>
       <guid isPermaLink="false">satrex-usluga-vzveshivanie-gruzov</guid>
-      <description><![CDATA[<p>Контроль массы вагонов и авто до и после погрузки: документы для РЖД, исключение перегруза и споров.</p><p><b>Цена/условия:</b> по запросу</p><p><a href="https://satrex.ru/uslugi/vzveshivanie-gruzov/">Подробнее на сайте</a></p>]]></description>
+      <description><![CDATA[<p>Контроль массы вагонов и автотранспорта до и после погрузки: документы для РЖД, исключение перегруза и споров.</p><p><b>Цена/условия:</b> по запросу</p><p><a href="https://satrex.ru/uslugi/vzveshivanie-gruzov/">Подробнее на сайте</a></p>]]></description>
       <category>Услуга</category>
       <pubDate>2026-12-12T00:00:00+03:00</pubDate>
     </item>
@@ -84,7 +84,7 @@
       <title>Стоимость: Ж/д перевозки грузов по России</title>
       <link>https://satrex.ru/uslugi/#stoimost</link>
       <guid isPermaLink="false">satrex-rate-zh-d-perevozki</guid>
-      <description><![CDATA[<p>Ориентировочная базовая ставка на грузовые операции на станции Кряж. Итоговая цена зависит от расстояния, типа подвижного состава и условий погрузки.</p><p><b>Цена/условия:</b> от 50 000 ₽</p><p><a href="https://satrex.ru/uslugi/#stoimost">Подробнее на сайте</a></p>]]></description>
+      <description><![CDATA[<p>Ориентировочная базовая ставка на станции Кряж. Итоговая цена зависит от груза, объёма и условий выполнения работ.</p><p><b>Цена/условия:</b> от 50 000 ₽</p><p><a href="https://satrex.ru/uslugi/#stoimost">Подробнее на сайте</a></p>]]></description>
       <category>Стоимость</category>
       <pubDate>2026-12-12T00:00:00+03:00</pubDate>
     </item>
@@ -92,7 +92,7 @@
       <title>Стоимость: Перевозка колёсной и гусеничной техники</title>
       <link>https://satrex.ru/uslugi/#stoimost</link>
       <guid isPermaLink="false">satrex-rate-perevozka-tehniki</guid>
-      <description><![CDATA[<p>Ориентировочная базовая ставка на грузовые операции на станции Кряж. Итоговая цена зависит от расстояния, типа подвижного состава и условий погрузки.</p><p><b>Цена/условия:</b> от 50 000 ₽</p><p><a href="https://satrex.ru/uslugi/#stoimost">Подробнее на сайте</a></p>]]></description>
+      <description><![CDATA[<p>Ориентировочная базовая ставка на станции Кряж. Итоговая цена зависит от груза, объёма и условий выполнения работ.</p><p><b>Цена/условия:</b> от 50 000 ₽</p><p><a href="https://satrex.ru/uslugi/#stoimost">Подробнее на сайте</a></p>]]></description>
       <category>Стоимость</category>
       <pubDate>2026-12-12T00:00:00+03:00</pubDate>
     </item>
@@ -100,15 +100,15 @@
       <title>Стоимость: Вагонные отправки со станции Кряж</title>
       <link>https://satrex.ru/uslugi/#stoimost</link>
       <guid isPermaLink="false">satrex-rate-vagonnyy-otpravki</guid>
-      <description><![CDATA[<p>Ориентировочная базовая ставка на грузовые операции на станции Кряж. Итоговая цена зависит от расстояния, типа подвижного состава и условий погрузки.</p><p><b>Цена/условия:</b> от 50 000 ₽</p><p><a href="https://satrex.ru/uslugi/#stoimost">Подробнее на сайте</a></p>]]></description>
+      <description><![CDATA[<p>Ориентировочная базовая ставка на станции Кряж. Итоговая цена зависит от груза, объёма и условий выполнения работ.</p><p><b>Цена/условия:</b> от 50 000 ₽</p><p><a href="https://satrex.ru/uslugi/#stoimost">Подробнее на сайте</a></p>]]></description>
       <category>Стоимость</category>
       <pubDate>2026-12-12T00:00:00+03:00</pubDate>
     </item>
     <item>
-      <title>Стоимость: Погрузо-разгрузочные работы</title>
+      <title>Стоимость: Погрузочно-разгрузочные работы</title>
       <link>https://satrex.ru/uslugi/#stoimost</link>
       <guid isPermaLink="false">satrex-rate-prr-raboty</guid>
-      <description><![CDATA[<p>Ориентировочная базовая ставка на грузовые операции на станции Кряж. Итоговая цена зависит от расстояния, типа подвижного состава и условий погрузки.</p><p><b>Цена/условия:</b> от 40 000 ₽</p><p><a href="https://satrex.ru/uslugi/#stoimost">Подробнее на сайте</a></p>]]></description>
+      <description><![CDATA[<p>Ориентировочная базовая ставка на станции Кряж. Итоговая цена зависит от груза, объёма и условий выполнения работ.</p><p><b>Цена/условия:</b> от 40 000 ₽</p><p><a href="https://satrex.ru/uslugi/#stoimost">Подробнее на сайте</a></p>]]></description>
       <category>Стоимость</category>
       <pubDate>2026-12-12T00:00:00+03:00</pubDate>
     </item>
@@ -116,7 +116,7 @@
       <title>Стоимость: Выгрузка железнодорожных вагонов</title>
       <link>https://satrex.ru/uslugi/#stoimost</link>
       <guid isPermaLink="false">satrex-rate-vygruzka-vagonov</guid>
-      <description><![CDATA[<p>Ориентировочная базовая ставка на грузовые операции на станции Кряж. Итоговая цена зависит от расстояния, типа подвижного состава и условий погрузки.</p><p><b>Цена/условия:</b> от 40 000 ₽</p><p><a href="https://satrex.ru/uslugi/#stoimost">Подробнее на сайте</a></p>]]></description>
+      <description><![CDATA[<p>Ориентировочная базовая ставка на станции Кряж. Итоговая цена зависит от груза, объёма и условий выполнения работ.</p><p><b>Цена/условия:</b> от 40 000 ₽</p><p><a href="https://satrex.ru/uslugi/#stoimost">Подробнее на сайте</a></p>]]></description>
       <category>Стоимость</category>
       <pubDate>2026-12-12T00:00:00+03:00</pubDate>
     </item>
@@ -124,7 +124,7 @@
       <title>Стоимость: Выгрузка щебня на повышенном пути</title>
       <link>https://satrex.ru/uslugi/#stoimost</link>
       <guid isPermaLink="false">satrex-rate-vygruzka-shchebnya</guid>
-      <description><![CDATA[<p>Ориентировочная базовая ставка на грузовые операции на станции Кряж. Итоговая цена зависит от расстояния, типа подвижного состава и условий погрузки.</p><p><b>Цена/условия:</b> от 40 000 ₽</p><p><a href="https://satrex.ru/uslugi/#stoimost">Подробнее на сайте</a></p>]]></description>
+      <description><![CDATA[<p>Ориентировочная базовая ставка на станции Кряж. Итоговая цена зависит от груза, объёма и условий выполнения работ.</p><p><b>Цена/условия:</b> от 40 000 ₽</p><p><a href="https://satrex.ru/uslugi/#stoimost">Подробнее на сайте</a></p>]]></description>
       <category>Стоимость</category>
       <pubDate>2026-12-12T00:00:00+03:00</pubDate>
     </item>
@@ -132,7 +132,7 @@
       <title>Стоимость: Хранение на открытой площадке</title>
       <link>https://satrex.ru/uslugi/#stoimost</link>
       <guid isPermaLink="false">satrex-rate-skladskoe-hranenie</guid>
-      <description><![CDATA[<p>Ориентировочная базовая ставка на грузовые операции на станции Кряж. Итоговая цена зависит от расстояния, типа подвижного состава и условий погрузки.</p><p><b>Цена/условия:</b> от 150 ₽/м²·мес</p><p><a href="https://satrex.ru/uslugi/#stoimost">Подробнее на сайте</a></p>]]></description>
+      <description><![CDATA[<p>Ориентировочная базовая ставка на станции Кряж. Итоговая цена зависит от груза, объёма и условий выполнения работ.</p><p><b>Цена/условия:</b> от 150 ₽/м²·мес</p><p><a href="https://satrex.ru/uslugi/#stoimost">Подробнее на сайте</a></p>]]></description>
       <category>Стоимость</category>
       <pubDate>2026-12-12T00:00:00+03:00</pubDate>
     </item>
@@ -140,7 +140,7 @@
       <title>Стоимость: Разработка схем погрузки и НТУ</title>
       <link>https://satrex.ru/uslugi/#stoimost</link>
       <guid isPermaLink="false">satrex-rate-shemy-pogruzki-ntu</guid>
-      <description><![CDATA[<p>Ориентировочная базовая ставка на грузовые операции на станции Кряж. Итоговая цена зависит от расстояния, типа подвижного состава и условий погрузки.</p><p><b>Цена/условия:</b> от 35 000 ₽</p><p><a href="https://satrex.ru/uslugi/#stoimost">Подробнее на сайте</a></p>]]></description>
+      <description><![CDATA[<p>Ориентировочная базовая ставка на станции Кряж. Итоговая цена зависит от груза, объёма и условий выполнения работ.</p><p><b>Цена/условия:</b> от 35 000 ₽</p><p><a href="https://satrex.ru/uslugi/#stoimost">Подробнее на сайте</a></p>]]></description>
       <category>Стоимость</category>
       <pubDate>2026-12-12T00:00:00+03:00</pubDate>
     </item>
@@ -148,7 +148,7 @@
       <title>Стоимость: Ж/д адрес грузополучателя</title>
       <link>https://satrex.ru/uslugi/#stoimost</link>
       <guid isPermaLink="false">satrex-rate-zh-d-adres</guid>
-      <description><![CDATA[<p>Ориентировочная базовая ставка на грузовые операции на станции Кряж. Итоговая цена зависит от расстояния, типа подвижного состава и условий погрузки.</p><p><b>Цена/условия:</b> от 15 000 ₽</p><p><a href="https://satrex.ru/uslugi/#stoimost">Подробнее на сайте</a></p>]]></description>
+      <description><![CDATA[<p>Ориентировочная базовая ставка на станции Кряж. Итоговая цена зависит от груза, объёма и условий выполнения работ.</p><p><b>Цена/условия:</b> от 15 000 ₽</p><p><a href="https://satrex.ru/uslugi/#stoimost">Подробнее на сайте</a></p>]]></description>
       <category>Стоимость</category>
       <pubDate>2026-12-12T00:00:00+03:00</pubDate>
     </item>

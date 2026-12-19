@@ -1,6 +1,19 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import PagePhotoGallery from "./page-photo-gallery";
 import { pagePhotoSets } from "./lib/page-photos";
+
+export const metadata: Metadata = {
+  title: "Страница не найдена — 404",
+  description:
+    "Запрошенная страница не найдена. Перейдите в нужный раздел сайта САТРЭКС: услуги железнодорожной логистики, фотогалерея, контакты.",
+  alternates: { canonical: null },
+  robots: {
+    index: false,
+    follow: true,
+    googleBot: { index: false, follow: true },
+  },
+};
 
 export default function NotFound() {
   return (
