@@ -133,7 +133,7 @@ export const servicePhotoSets: Record<string, readonly PagePhoto[]> = {
   "pogruzochno-razgruzochnye-raboty": [
     photo(
       5,
-      "Выгрузка трубной продукции из платформ-трубовозов автомобильным краном",
+      "Выгрузка трубной продукции со специализированных платформ автомобильным краном",
       1600,
       766,
     ),
