@@ -1,0 +1,14 @@
+app/lib/satrex.ts
+  h_6c47c6fc058efb 86-87,102,118,133-134,145,176-177,189,197,248-249,299-300,347-348,393-395,429-431,474-475,515
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "47f53a9499fc15dbaf2f2299b998a170e76ff285",
+  "prompts": {},
+  "humans": {
+    "h_6c47c6fc058efb": {
+      "author": "fedkov365 <lef365@gmail.com>"
+    }
+  }
+}
