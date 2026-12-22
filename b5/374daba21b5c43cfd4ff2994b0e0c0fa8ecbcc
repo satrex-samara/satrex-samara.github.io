@@ -1,0 +1,22 @@
+app/lib/satrex.ts
+  h_6c47c6fc058efb 86-87,102,118,133-134,145,172-173,185,193,244-245,295-296,334-335,375-377,391,406-408,446-447,463,475
+app/page.tsx
+  h_6c47c6fc058efb 58,76-77
+app/uslugi/[slug]/page.tsx
+  h_6c47c6fc058efb 111,153-156
+public/llms-full.txt
+  h_6c47c6fc058efb 1-51
+public/sitemap.xml
+  h_6c47c6fc058efb 5-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b5374daba21b5c43cfd4ff2994b0e0c0fa8ecbcc",
+  "prompts": {},
+  "humans": {
+    "h_6c47c6fc058efb": {
+      "author": "fedkov365 <lef365@gmail.com>"
+    }
+  }
+}
