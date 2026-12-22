@@ -1,0 +1,24 @@
+app/fotogalereya/page.tsx
+  h_6c47c6fc058efb 7,16-18,46-83,105-122,152-167,169-176,178-214,220-231
+app/gruzoperevozki-gazel/page.tsx
+  h_6c47c6fc058efb 162,216-218,420-421,425-427
+app/lib/satrex.ts
+  h_6c47c6fc058efb 158-161,324-327,351-352,370-373,395-396,406-409,432-433,451-454
+app/page.tsx
+  h_6c47c6fc058efb 115,839-845
+app/uslugi/[slug]/page.tsx
+  h_6c47c6fc058efb 87,286-291
+app/uslugi/page.tsx
+  h_6c47c6fc058efb 47,82-104,135-153
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "455ef3e671978588e9e02244888f060415bca406",
+  "prompts": {},
+  "humans": {
+    "h_6c47c6fc058efb": {
+      "author": "fedkov365 <lef365@gmail.com>"
+    }
+  }
+}
