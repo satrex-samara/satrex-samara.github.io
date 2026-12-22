@@ -1,0 +1,20 @@
+app/page.tsx
+  h_6c47c6fc058efb 55,75-102,310-401
+public/llms.txt
+  h_6c47c6fc058efb 1-40
+public/robots.txt
+  h_6c47c6fc058efb 4-46,51
+public/sitemap.xml
+  h_6c47c6fc058efb 4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "89879d7b63ff620ad800a85fd64659d038752d52",
+  "prompts": {},
+  "humans": {
+    "h_6c47c6fc058efb": {
+      "author": "fedkov365 <lef365@gmail.com>"
+    }
+  }
+}
