@@ -1,0 +1,24 @@
+app/gruzoperevozki-gazel/page.tsx
+  h_6c47c6fc058efb 9,108,176,324
+app/gruzoperevozki-na-sever/page.tsx
+  h_6c47c6fc058efb 11,83,150,158,384
+app/layout.tsx
+  h_6c47c6fc058efb 25,54,154
+app/lib/satrex.ts
+  h_6c47c6fc058efb 80,86,127,170,242,293,299,320,341,347,387,423,447,468,475,481,495
+app/page.tsx
+  h_6c47c6fc058efb 161,395,492,518,737,741-742
+app/uslugi/page.tsx
+  h_6c47c6fc058efb 11,107-109
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "30af0f66d5159ea7502edbd38b0b2db246cfd0a3",
+  "prompts": {},
+  "humans": {
+    "h_6c47c6fc058efb": {
+      "author": "fedkov365 <lef365@gmail.com>"
+    }
+  }
+}
