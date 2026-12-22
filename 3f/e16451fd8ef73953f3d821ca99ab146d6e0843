@@ -1,0 +1,16 @@
+app/gruzoperevozki-gazel/page.tsx
+  h_6c47c6fc058efb 49-50,53-54,57-58,61-74,77-78,89,120,169
+app/page.tsx
+  h_6c47c6fc058efb 462-464
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3fe16451fd8ef73953f3d821ca99ab146d6e0843",
+  "prompts": {},
+  "humans": {
+    "h_6c47c6fc058efb": {
+      "author": "fedkov365 <lef365@gmail.com>"
+    }
+  }
+}
