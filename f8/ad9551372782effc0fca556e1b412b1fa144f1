@@ -1,0 +1,16 @@
+app/fotogalereya/page.tsx
+  h_6c47c6fc058efb 224
+app/globals.css
+  h_6c47c6fc058efb 302,323-324
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f8ad9551372782effc0fca556e1b412b1fa144f1",
+  "prompts": {},
+  "humans": {
+    "h_6c47c6fc058efb": {
+      "author": "fedkov365 <lef365@gmail.com>"
+    }
+  }
+}
