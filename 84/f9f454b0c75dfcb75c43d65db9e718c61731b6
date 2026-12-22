@@ -1,0 +1,30 @@
+app/gruzoperevozki-na-sever/page.tsx
+  h_6c47c6fc058efb 1-535
+app/layout.tsx
+  h_6c47c6fc058efb 182-189
+app/lib/page-photos.ts
+  h_6c47c6fc058efb 60-79
+app/lib/satrex.ts
+  h_6c47c6fc058efb 15-17,307,329-332,512-515,607-608,645-648
+app/page.tsx
+  h_6c47c6fc058efb 115,606-608,640-642,652-654,732-790,911
+app/uslugi/page.tsx
+  h_6c47c6fc058efb 47,105,231-248
+public/llms-full.txt
+  h_6c47c6fc058efb 17,33,40
+public/llms.txt
+  h_6c47c6fc058efb 17,24,31
+public/sitemap.xml
+  h_6c47c6fc058efb 4-5,8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "84f9f454b0c75dfcb75c43d65db9e718c61731b6",
+  "prompts": {},
+  "humans": {
+    "h_6c47c6fc058efb": {
+      "author": "fedkov365 <lef365@gmail.com>"
+    }
+  }
+}
