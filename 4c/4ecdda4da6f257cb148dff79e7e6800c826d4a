@@ -1,0 +1,32 @@
+app/fotogalereya/page.tsx
+  h_6c47c6fc058efb 39
+app/gruzoperevozki-gazel/page.tsx
+  h_6c47c6fc058efb 93
+app/lib/page-photos.ts
+  h_6c47c6fc058efb 136
+app/lib/satrex.ts
+  h_6c47c6fc058efb 86,118,133-134,176-177,249,257,284,345,347,351,362,378,393,429,545,549,592,607
+app/page.tsx
+  h_6c47c6fc058efb 346-348,395,621-625
+public/llms-full.txt
+  h_6c47c6fc058efb 12
+public/rss-all.xml
+  h_6c47c6fc058efb 95
+public/rss-gallery.xml
+  h_6c47c6fc058efb 44,47
+public/rss-preview.html
+  h_6c47c6fc058efb 64-66
+public/rss-services.xml
+  h_6c47c6fc058efb 55
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4c4ecdda4da6f257cb148dff79e7e6800c826d4a",
+  "prompts": {},
+  "humans": {
+    "h_6c47c6fc058efb": {
+      "author": "fedkov365 <lef365@gmail.com>"
+    }
+  }
+}
