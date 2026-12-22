@@ -1,0 +1,36 @@
+app/fotogalereya/page.tsx
+  h_6c47c6fc058efb 35,37,44,46,48-49,72,79,86,112,173
+app/gruzoperevozki-gazel/page.tsx
+  h_6c47c6fc058efb 44,50,85,89,104,112,132,134,148,169,224,259-260,289,317,338,354-355,469,475
+app/gruzoperevozki-na-sever/page.tsx
+  h_6c47c6fc058efb 58,64,76,91,99,103,110-111,121,127,139,150,154,162,166,184,273,315,352-355,429,512,535-539
+app/layout.tsx
+  h_6c47c6fc058efb 153-154,242
+app/lib/satrex.ts
+  h_6c47c6fc058efb 5,44,86-87,106,110,118,133-134,145,153,176-177,227,249,264,299-300,308,348,356,366,394,406,430,475,511,515,545,624,648
+app/not-found.tsx
+  h_6c47c6fc058efb 29
+app/page.tsx
+  h_6c47c6fc058efb 114,153,161-162,281,283,293-295,353,365,371-381,398-401,406,622,705,738-742,752,762-763,905-906,908
+app/uslugi/[slug]/page.tsx
+  h_6c47c6fc058efb 93,162,178,293-295
+app/uslugi/page.tsx
+  h_6c47c6fc058efb 54,112,123,126-127,162-164,248,262,283-285
+public/llms.txt
+  h_6c47c6fc058efb 24
+public/rss-gallery.xml
+  h_6c47c6fc058efb 12,15,28,31,84,87,100,103,116,119,124,127
+public/rss-preview.html
+  h_6c47c6fc058efb 66
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b35726c464402aed753a2fd7ce2b81723ece3743",
+  "prompts": {},
+  "humans": {
+    "h_6c47c6fc058efb": {
+      "author": "fedkov365 <lef365@gmail.com>"
+    }
+  }
+}
