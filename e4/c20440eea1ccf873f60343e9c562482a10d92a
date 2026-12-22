@@ -1,0 +1,22 @@
+app/layout.tsx
+  h_6c47c6fc058efb 77-81
+public/rss-all.xml
+  h_6c47c6fc058efb 1-124
+public/rss-gallery.xml
+  h_6c47c6fc058efb 1-220
+public/rss-preview.html
+  h_6c47c6fc058efb 1-70
+public/rss-services.xml
+  h_6c47c6fc058efb 1-156
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e4c20440eea1ccf873f60343e9c562482a10d92a",
+  "prompts": {},
+  "humans": {
+    "h_6c47c6fc058efb": {
+      "author": "fedkov365 <lef365@gmail.com>"
+    }
+  }
+}
