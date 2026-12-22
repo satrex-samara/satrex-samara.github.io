@@ -1,0 +1,14 @@
+public/sitemap.xml
+  h_6c47c6fc058efb 18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a42f5aea92e4c36a2c319b271254d70b2e953818",
+  "prompts": {},
+  "humans": {
+    "h_6c47c6fc058efb": {
+      "author": "fedkov365 <lef365@gmail.com>"
+    }
+  }
+}
