@@ -1,0 +1,14 @@
+app/uslugi/page.tsx
+  h_6c47c6fc058efb 11,48-75,178-194,215,219,222-223,226,257-262
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "031376485a5a94b78cf64b4f07cd6c23ff4eb6fa",
+  "prompts": {},
+  "humans": {
+    "h_6c47c6fc058efb": {
+      "author": "fedkov365 <lef365@gmail.com>"
+    }
+  }
+}
