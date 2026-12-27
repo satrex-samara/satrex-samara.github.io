@@ -70,7 +70,7 @@ test("service page renders price and FAQ", async ({ page }) => {
 
 test("cookie banner shows, accepts and stays hidden", async ({ page }) => {
   await page.goto("/");
-  const banner = page.getByText("Мы используем файлы cookie");
+  const banner = page.getByText("Аналитические и рекламные cookie");
   await expect(banner).toBeVisible();
   await page.getByRole("button", { name: "Принять" }).click();
   await expect(banner).toBeHidden();
@@ -170,5 +170,36 @@ test("page-specific photo galleries use distinct local images", async ({
     .first()
     .click();
   await expect(page).toHaveURL(/\/fotogalereya\/#photo-14$/);
-  await expect(page.locator("#photo-14")).toBeVisible();
+  const dialog = page.getByRole("dialog", { name: "Просмотр фотографии" });
+  await expect(dialog).toBeVisible();
+  await expect(
+    dialog.getByRole("img", {
+      name: "Погрузка по торцевой эстакаде негабаритного H2200 бульдозера на железнодорожную платформу",
+    }),
+  ).toBeVisible();
+  await expect(page.getByRole("button", { name: "Закрыть просмотр" })).toBeFocused();
+  await page.keyboard.press("Escape");
+  await expect(dialog).toBeHidden();
+  await expect(page).not.toHaveURL(/#photo-/);
+});
+
+test("gallery lightbox opens by keyboard and returns focus on Escape", async ({
+  page,
+}) => {
+  await page.goto("/fotogalereya/");
+  const trigger = page.getByRole("button", {
+    name: "Погрузка железнодорожных вагонов на станции Кряж Куйбышевской ЖД",
+  });
+  await trigger.focus();
+  await page.keyboard.press("Enter");
+
+  const dialog = page.getByRole("dialog", { name: "Просмотр фотографии" });
+  await expect(dialog).toBeVisible();
+  await expect(page.getByRole("button", { name: "Закрыть просмотр" })).toBeFocused();
+  await expect(page).toHaveURL(/#photo-1$/);
+
+  await page.keyboard.press("Escape");
+  await expect(dialog).toBeHidden();
+  await expect(trigger).toBeFocused();
+  await expect(page).not.toHaveURL(/#photo-/);
 });

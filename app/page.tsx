@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import Icon from "./icons";
 import PagePhotoGallery from "./page-photo-gallery";
@@ -226,14 +225,17 @@ export default function Home() {
                 </li>
               </ul>
               <figure className="mt-5 overflow-hidden rounded-xl border border-white/10">
-                <Image
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
                   src="/gallery/20.jpg"
+                  srcSet="/gallery/thumbs/20.jpg 800w, /gallery/20.jpg 1600w"
+                  sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 560px"
                   alt="Подъём многоосного полуприцепа автомобильным краном над железнодорожным вагоном"
                   width={1600}
                   height={764}
                   loading="eager"
+                  fetchPriority="high"
                   decoding="async"
-                  unoptimized
                   className="aspect-[16/9] w-full object-cover"
                 />
               </figure>
@@ -294,6 +296,12 @@ export default function Home() {
                 подвижным составом в Нижневартовск, Лабытнанги, Ноябрьск, Усинск,
                 на Сахалин, на Урал, в Сибирь и на Дальний Восток. Берём проектные
                 грузы: буровые установки, химреагенты, модульные здания, ЖБИ.
+              </p>
+              <p className="text-sm text-slate-400">
+                {site.legalName} · терминал: {contacts.addressFull} ·{" "}
+                {contacts.position.toLowerCase()}: {contacts.director}. Работаем
+                по стандартам РЖД: заявка ГУ-12, единый лицевой счёт, схемы
+                погрузки и крепления по ТУ и НТУ.
               </p>
             </div>
             <ul className="space-y-3 text-sm text-slate-300">

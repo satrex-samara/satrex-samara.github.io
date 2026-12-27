@@ -291,40 +291,32 @@ tbody tr {
   }
 }
 
-/* ---------- Лайтбокс фотогалереи (CSS-only, через :target) ---------- */
+/* ---------- Лайтбокс фотогалереи (нативный <dialog>) ---------- */
 
-.lightbox {
-  position: fixed;
-  inset: 0;
-  z-index: 80;
-  display: none;
-  place-items: center;
+.photo-dialog {
+  border: 0;
   padding: 12px;
+  background: transparent;
+  color: inherit;
+  max-width: min(1600px, calc(100vw - 24px));
+  max-height: 96vh;
+  overflow: visible;
+}
+
+.photo-dialog::backdrop {
   background: rgba(2, 6, 23, 0.94);
-  overflow: auto;
 }
 
-.lightbox:target {
-  display: grid;
-}
-
-.lightbox__backdrop {
-  position: absolute;
-  inset: 0;
-  cursor: zoom-out;
-}
-
-.lightbox__content {
+.photo-dialog__content {
   position: relative;
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 10px;
-  max-width: min(1600px, calc(100vw - 24px));
-  max-height: 96vh;
+  margin: 0;
 }
 
-.lightbox__content img {
+.photo-dialog__img {
   max-width: 100%;
   max-height: 78vh;
   width: auto;
@@ -334,7 +326,7 @@ tbody tr {
   box-shadow: 0 30px 80px -30px rgba(0, 0, 0, 0.9);
 }
 
-.lightbox__content figcaption {
+.photo-dialog__content figcaption {
   color: #cbd5e1;
   font-size: 13px;
   line-height: 1.4;
@@ -342,11 +334,12 @@ tbody tr {
   max-width: 60ch;
 }
 
-.lightbox__close {
+.photo-dialog__close {
   position: absolute;
-  top: 18px;
-  right: 18px;
+  top: 12px;
+  right: 12px;
   z-index: 2;
+  min-height: 44px;
   padding: 10px 16px;
   border-radius: 10px;
   border: 1px solid rgba(255, 255, 255, 0.25);
@@ -354,10 +347,16 @@ tbody tr {
   color: #fff;
   font-weight: 600;
   font-size: 14px;
+  cursor: pointer;
 }
 
-.lightbox__close:hover {
+.photo-dialog__close:hover {
   background: #00bb7f;
   border-color: #00bb7f;
   color: #020617;
+}
+
+.photo-dialog__close:focus-visible {
+  outline: 2px solid #00d294;
+  outline-offset: 2px;
 }

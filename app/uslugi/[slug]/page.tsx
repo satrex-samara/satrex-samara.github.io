@@ -157,6 +157,18 @@ export default async function ServicePage({
             {s.h1}
           </h1>
           <p className="mt-4 text-2xl font-bold text-emerald-400">{s.price}</p>
+          {s.price === "по запросу" && (
+            <p className="mt-2 text-sm text-slate-400">
+              Базовые ставки на грузовые операции терминала — на странице{" "}
+              <Link
+                href="/uslugi/#stoimost"
+                className="font-semibold text-emerald-400 transition hover:text-emerald-300"
+              >
+                «Стоимость услуг»
+              </Link>
+              ; точную цену рассчитаем по вашей заявке.
+            </p>
+          )}
           <p className="mt-2 text-xs text-slate-500">
             Обновлено:{" "}
             <time dateTime="2026-12-19">19 декабря 2026</time>

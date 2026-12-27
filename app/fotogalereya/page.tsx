@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import GalleryLightbox, { type Photo } from "./gallery-lightbox";
 
 export const metadata: Metadata = {
   title: "Фотогалерея — погрузка и выгрузка вагонов на станции Кряж",
@@ -28,8 +29,6 @@ export const metadata: Metadata = {
     images: ["/gallery-og.jpg"],
   },
 };
-
-type Photo = { n: number; src: string; thumb: string; alt: string; w: number; h: number };
 
 const photos: Photo[] = [
   { n: 1, src: "/gallery/01.jpg", thumb: "/gallery/thumbs/01.jpg", alt: "Погрузка железнодорожных вагонов на станции Кряж Куйбышевской ЖД", w: 1536, h: 1536 },
@@ -173,76 +172,7 @@ export default function FotoPage() {
         Обновлено: <time dateTime="2026-12-19">19 декабря 2026</time>
       </p>
 
-      {photoGroups.map((g) => (
-        <section key={g.title} className="mt-12">
-          <h2 className="text-2xl font-bold text-white">{g.title}</h2>
-          <p className="mt-2 max-w-3xl text-slate-400">
-            {g.text}{" "}
-            <Link
-              href={g.href}
-              className="font-semibold text-emerald-400 transition hover:text-emerald-300"
-            >
-              {g.linkLabel} →
-            </Link>
-          </p>
-          <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {photos
-              .filter((p) => g.ids.includes(p.n))
-              .map((p) => (
-                <figure
-                  key={p.n}
-                  className="group overflow-hidden rounded-2xl border border-white/10 bg-slate-900/50"
-                >
-                  <a
-                    href={`#photo-${p.n}`}
-                    className="block overflow-hidden"
-                    aria-label={`Открыть фото: ${p.alt}`}
-                  >
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img
-                      src={p.thumb}
-                      srcSet={`${p.thumb} 800w, ${p.src} ${p.w}w`}
-                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"
-                      alt={p.alt}
-                      width={800}
-                      height={Math.round((800 * p.h) / p.w)}
-                      loading={p.n <= 3 ? "eager" : "lazy"}
-                      decoding="async"
-                      className="aspect-[4/3] w-full object-cover transition duration-300 group-hover:scale-[1.03]"
-                    />
-                  </a>
-                  <figcaption className="px-3 py-2 text-xs leading-snug text-slate-400">
-                    {p.alt}
-                  </figcaption>
-                </figure>
-              ))}
-          </div>
-        </section>
-      ))}
-
-      {photos.map((p) => (
-        <div key={`lb-${p.n}`} id={`photo-${p.n}`} className="lightbox">
-          <a href="#" className="lightbox__backdrop" aria-label="Закрыть просмотр" />
-          <figure className="lightbox__content">
-            <div
-              role="img"
-              aria-label={p.alt}
-              style={{
-                width: `min(1600px, calc(100vw - 24px), calc(84vh * ${p.w / p.h}))`,
-                aspectRatio: `${p.w} / ${p.h}`,
-                backgroundImage: `url(${p.src})`,
-                backgroundSize: "contain",
-                backgroundPosition: "center",
-                backgroundRepeat: "no-repeat",
-              }}
-            />
-            <figcaption>{p.alt}</figcaption>
-          </figure>
-          <a href="#" className="lightbox__close" aria-label="Закрыть">
-            Закрыть &#10005;
-          </a>
-        </div>
-      ))}
+      <GalleryLightbox photos={photos} groups={photoGroups} />
 
       <div className="mt-12 rounded-2xl border border-white/10 bg-slate-900/50 p-6">
         <h2 className="text-lg font-semibold text-white">Смотрите также</h2>
