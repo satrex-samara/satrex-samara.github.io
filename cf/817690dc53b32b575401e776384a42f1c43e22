@@ -1,0 +1,55 @@
+public/sitemap.xml
+  s_ab39e909f8b61a::t_b52c130f233499 5
+  s_ab39e909f8b61a::t_3d5ddfc5a5d855 3
+  s_ab39e909f8b61a::t_457b886523afa3 17
+app/fotogalereya/gallery-lightbox.tsx
+  s_ab39e909f8b61a::t_b091ebaab2bfdb 1-154
+app/fotogalereya/page.tsx
+  s_ab39e909f8b61a::t_b6aba90125b28c 175
+  s_ab39e909f8b61a::t_166d2c16e32846 3
+scripts/optimize-images.mjs
+  s_ab39e909f8b61a::t_921dc1e33f2b6a 1-35
+app/uslugi/[slug]/page.tsx
+  s_ab39e909f8b61a::t_ca6eb6ce617234 160-171
+app/cookie-banner.tsx
+  s_ab39e909f8b61a::t_8a58b0730257ce 27-29
+public/rss-preview.html
+  s_ab39e909f8b61a::t_77d0ec673238f1 6
+app/page.tsx
+  s_ab39e909f8b61a::t_75774d960f61ca 228-229,231-232,237
+  s_ab39e909f8b61a::t_da543893bb8baa 300-305
+app/privacy/page.tsx
+  s_ab39e909f8b61a::t_b18d05cd25af15 84-85
+  s_ab39e909f8b61a::t_5a1aa9c5e4635e 188-190,201,205-206,209-212,215-218
+  s_ab39e909f8b61a::t_896f260548d13b 279-280
+  s_ab39e909f8b61a::t_2989d2fbb79846 73,120,126-130,143-146,163-165
+app/globals.css
+  s_ab39e909f8b61a::t_3b1b948870ce28 294,296-297,299-303,306-307,310,316,319,329,337,339-340,342,350,353,358-362
+package.json
+  s_ab39e909f8b61a::t_de8ff0ac4dc3de 10
+  s_ab39e909f8b61a::t_54ac8571109c11 26
+tests/smoke.spec.ts
+  s_ab39e909f8b61a::t_e626fb702c85ad 73
+  s_ab39e909f8b61a::t_aaad6ea774c063 173-176,178-204
+  s_ab39e909f8b61a::t_7671cb34e87ef0 177
+app/page-photo-gallery.tsx
+  s_ab39e909f8b61a::t_ee4aae8e78447d 62-63
+package-lock.json
+  s_ab39e909f8b61a::t_6c09743a1d0158 23,528,6019,6069
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "cf817690dc53b32b575401e776384a42f1c43e22",
+  "prompts": {},
+  "sessions": {
+    "s_ab39e909f8b61a": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d48d0ae41ffdrJXEJPDgKnTSzs",
+        "model": "deepseek-v4.1-flash:free"
+      },
+      "human_author": "fedkov365 <lef365@gmail.com>"
+    }
+  }
+}
